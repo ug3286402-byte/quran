@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Quran Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0f4c45;--sky:#e8f3f1;--gold:#e0a526;--ink:#17302d;--white:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+h1,h2{font-family:Amiri,serif;line-height:1.25}
+h1{font-size:clamp(2.2rem,6vw,3.6rem)}
+h2{font-size:2rem;margin-bottom:24px}
+section,nav,footer{padding:64px max(6%,calc((100% - 1100px)/2))}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:16px;padding-bottom:16px;background:var(--green);color:var(--white)}
+nav a{color:var(--white);text-decoration:none;margin-right:18px}
+.hero{background:var(--green);color:var(--white);display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;align-items:center}
+.hero p{margin:18px 0 28px;max-width:46ch}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);padding:13px 24px;border:0;border-radius:6px;font:700 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.arch{border:3px solid var(--gold);border-radius:999px 999px 12px 12px;overflow:hidden;aspect-ratio:4/5;max-width:380px;width:100%;margin:auto;padding:8px}
+.media{width:100%;height:100%;object-fit:cover;background:var(--sky);color:var(--green);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;border-radius:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.course{border-top:4px solid var(--gold);background:var(--sky);padding:24px}
+.tint{background:var(--sky)}
+.photo{aspect-ratio:4/3;border-radius:10px;overflow:hidden;border:1px solid #c5ddd8}
+video{width:100%;aspect-ratio:16/9;background:#000;border-radius:10px}
+form{display:grid;gap:12px;max-width:480px}
+input,select{padding:12px;border:1px solid #9bbab4;border-radius:6px;font:inherit;background:var(--white);color:var(--ink)}
+footer{background:var(--green);color:var(--white)}
+footer a{color:var(--gold)}
+.wa{position:fixed;right:18px;bottom:18px;box-shadow:0 4px 14px #0005}
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <strong>Amina Quran Academy</strong>
+  <div><a href="#courses">Courses</a><a href="#gallery">Gallery</a><a href="#join">Join Class</a><a href="#contact">Contact</a></div>
+</nav>
+
+<section class="hero">
+  <div>
+    <h1>Learn the Quran online with a Hafiz</h1>
+    <p>One-to-one and small group classes for children: Qaida, Nazra, Tajweed and Hifz, from home.</p>
+    <a class="btn" href="#join">Book a free trial class</a>
+  </div>
+  <div class="arch">
+    <!-- Photo: <img class="media" src="images/hero.jpg" alt="Child reading Quran"> -->
+    <div class="media">Main photo<br>
+     <div class="hero_image">
+       <img src="image/2.jpg" alt="">
+     </div></div>
+  </div>
+</section>
+
+<section id="courses">
+  <h2>Our courses</h2>
+  <div class="grid">
+    <div class="course"><h3>Noorani Qaida</h3><p>Letters and correct pronunciation for beginners.</p></div>
+    <div class="course"><h3>Nazra with Tajweed</h3><p>Fluent reading with the rules of recitation.</p></div>
+    <div class="course"><h3>Hifz</h3><p>Memorisation with daily revision and progress checks.</p></div>
+  </div>
+</section>
+
+<section id="gallery" class="tint">
+  <h2>Our students learning</h2>
+  <div class="grid">
+    <!-- Replace each div with: <img class="media" src="images/1.jpg" alt="Online class"> -->
+    <div class="photo"><div class="media"><img src="image/1 (8).jpg" alt=""></div></div>
+    <div class="photo"><div class="media"><img src="image/1 (7).jpg" alt=""></div></div>
+    <div class="photo"><div class="media"><img src="image/1 (5).jpg" alt=""></div></div>
+  </div>
+</section>
+
+<section id="video">
+  <h2>Watch a class</h2>
+  <div class="section_video">
+    
+  <div class="video_main">
+   <video controls preload="metadata">
+    <source src="image/a4225aa4-385e-455e-bb0b-7799d23c71a6.mp4" type="video/mp4">
+    Your browser does not support video.
+  </video>
+  </div>
+  <div class="video_main">
+   <video controls preload="metadata">
+    <source src="image/8165766-uhd_2160_3840_25fps.mp4" type="video/mp4">
+    Your browser does not support video.
+  </video>
+  </div>
+  </div>
+</section>
+
+<section id="join" class="tint">
+  <h2>Join an online class</h2>
+  <form id="form">
+    <input id="parent" placeholder="Parent's name" aria-label="Parent's name" required>
+    <input id="age" type="number" min="4" max="17" placeholder="Child's age" aria-label="Child's age" required>
+    <select id="course" aria-label="Course">
+      <option>Noorani Qaida</option><option>Nazra with Tajweed</option><option>Hifz</option>
+    </select>
+    <input id="time" placeholder="Best time for class" aria-label="Best time for class" required>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+  </form>
+  <p style="margin-top:16px">Classes run on Zoom or Google Meet. We send the link to parents, and a parent is welcome to sit in on any class.</p>
+</section>
+
+<footer id="contact">
+  <h2>Contact us</h2>
+  <p>Phone / WhatsApp: <a id="phone"></a></p>
+  <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+</footer>
+
+<a class="btn wa" id="wa" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+// Yahan apna number likhein (92 ke saath, bina + aur bina 0)
+const NUMBER = "923477577210";
+
+const base = "https://wa.me/" + NUMBER;
+document.getElementById("wa").href = base;
+const phone = document.getElementById("phone");
+phone.textContent = "+" + NUMBER;
+phone.href = "tel:+" + NUMBER;
+
+document.getElementById("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value;
+  const msg = `Assalam o Alaikum, I want a trial class.
+Parent: ${v("parent")}
+Child's age: ${v("age")}
+Course: ${v("course")}
+Time: ${v("time")}`;
+  window.open(base + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+
+.section_video {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    height: auto;
+}
+.video_main {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+}
+.hero_image img {
+        width: fit-content;
+}
+@media (max-width:320px) {
+    .section_video {
+        flex-direction: column;
+    }
+}
